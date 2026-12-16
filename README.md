@@ -1,4 +1,4 @@
-# Natural ventilation in a Shanghai office building
+# Comprehensive Assessment of Achievable Natural Ventilation Potential by Integrating Climate, Building Performance and Control Optimization
 
 - `01_simulation/` contains the two EnergyPlus IDF templates with embedded Energy Management System (EMS) programs, weather, schedules, room areas and the dual-model simulation script.
 - `02_data/` contains 2,500 simulated cases with a fixed training/test split and the April–November search bounds. Each case has 16 temperature thresholds (°C), annual thermal comfort hours (h) and annual load intensity (kWh/(m²·a)).
