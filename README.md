@@ -1,9 +1,10 @@
 # Comprehensive Assessment of Achievable Natural Ventilation Potential by Integrating Climate, Building Performance and Control Optimization
 
+- `01_simulation/` contains two EnergyPlus Input Data File (IDF) templates with embedded Energy Management System (EMS) programs, weather data, schedules, room areas and the dual-model simulation script.
 
-- `01_simulation/` contains the two EnergyPlus IDF templates with embedded Energy Management System (EMS) programs, weather, schedules, room areas and the dual-model simulation script.
 - `02_data/` contains 2,500 simulated cases with a fixed training/test split and the April–November search bounds. Each case has 16 temperature thresholds (°C), annual thermal comfort hours (h) and annual load intensity (kWh/(m²·a)).
-- `03_examples/workflow.py` demonstrates XGBoost training with a small parameter grid and five-fold cross-validation, NSGA-II optimization and equal-weight TOPSIS selection.
+
+- `03_examples/workflow.py` demonstrates Extreme Gradient Boosting (XGBoost) training with a reduced hyperparameter grid and five-fold cross-validation, multi-objective optimization using the Non-dominated Sorting Genetic Algorithm II (NSGA-II), and balanced solution selection using the Technique for Order Preference by Similarity to Ideal Solution (TOPSIS) with equal weights.
 
 ## Setup
 
